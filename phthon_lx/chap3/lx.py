@@ -1,0 +1,20 @@
+print('-'*40)
+num=eval(input('请输入一个四位数：'))
+print(type(num))
+print('获取num个位上的数：',num%10)
+print('获取num十位上的数：',num//10%10)
+print('获取num百位上的数：',num//10//10%10)
+print('获取num千位上的数：',num//1000)
+
+print('-'*40)
+num2=input('请输入一个四位数：')
+print('获取num2个位上的数字：',num2[3])
+print('获取num2十位上的数字：',num2[2])
+print('获取num2百位上的数字：',num2[1])
+print('获取num2千位上的数字：',num2[0])
+
+
+f_height=eval(input('请输入父亲的身高：'))
+m_height=eval(input('请输入母亲的身高：'))
+s_height=float((f_height + m_height) * 0.54)
+print('根据父亲和母亲的身高预测儿子的身高：', s_height)

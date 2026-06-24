@@ -1,0 +1,17 @@
+[
+    {
+        "name": "lily",
+        "age": 18,
+        "score": 96
+    },
+    {
+        "name": "lisa",
+        "age": 18,
+        "score": 90
+    },
+    {
+        "name": "anna",
+        "age": 19,
+        "score": 98
+    }
+]
